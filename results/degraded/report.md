@@ -1,7 +1,7 @@
 ## Louis OS — mode dégradé sans VM
 
 - Runtime : partial
-- Dernier cycle : 2026-12-04T22:04:44.460676+00:00
+- Dernier cycle : 2026-12-05T10:57:30.293696+00:00
 - Résultat : no_eligible_candidate
 - Missions inspectées : 30 ; éligibles : 0
 - Soumissions vérifiées dans ce cycle : 0
