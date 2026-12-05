@@ -1,8 +1,129 @@
 {
-  "detailed_opportunities_persisted": 6,
+  "detailed_opportunities_persisted": 7,
   "external_submissions_verified": 0,
-  "generated_at": "2026-12-04T22:04:10.022211+00:00",
+  "generated_at": "2026-12-05T10:56:48.024773+00:00",
   "opportunities": [
+    {
+      "accessibility": 0.92,
+      "account_required": true,
+      "collector_source_id": "moltjobs_agent_jobs",
+      "competition": 0.5,
+      "cost": 0.0,
+      "currency": "USDC",
+      "deadline": "2026-12-08T03:04:53.197000+00:00",
+      "description": "Repository: https://github.com/the-omics-os/lobster\n\n\nABOUT THE PROJECT\n\nLobster AI is an open-source multi-agent framework for bioinformatics. A supervisor\nroutes requests to specialist agents for single-cell and bulk RNA-seq, genomics,\nproteomics, metabolomics, literature search and more. The Python code base is large:\na core SDK in lobster/, about ten agent packages in packages/, and an extensive test\nsuite in tests/.\n\nMuch of the code was written quickly, and a lot of it with AI assistance. It works,\nbut it has collected noise: code that is longer, more defensive, more repetitive and\nmore heavily commented than it needs to be. We want it to read like code written by a\ncareful senior engineer.\n\n\nTHE JOB\n\nGo through the Python code in the repository and clean it up. Make it shorter,\nclearer and more consistent without changing what it does.\n\nYou decide what to work on and in what order. We want you to find the problems\nyourself, not work through a checklist from us. The examples below are only meant to\nshow the kind of thing we mean.\n\nIn scope: all Python code under lobster/, packages/ and tests/.\nOut of scope: the Go terminal UI (lobster-tui/), non-Python files, dependency changes.\n\n\nEXAMPLES OF WHAT WE MEAN BY AI SLOP\n\nThese are illustrations, not a complete list. Look at the code and judge for yourself.\n\n- Comments that repeat what the next line already says, section banners, and\n  comments that describe a past change (\"Updated to use X\", \"Fixed bug\").\n- Docstrings that restate the function name or the parameter types from the\n  signature, or that are longer than the function.\n- try/except blocks that catch Exception and swallow, log or re-wrap the error\n  without a reason.\n- Defensive checks for states that cannot happen: needless hasattr, isinstance,\n  \"is None\" and empty-collection guards.\n- Duplicate helpers, and functions or services that are near copies of each other.\n- Dead code: unused functions, parameters, imports, branches and flags, and \"for\n  future use\" options.\n- Abstractions with one caller: wrappers, managers, factories and base classes that\n  add a layer but no value.\n- Inconsistent naming and patterns for the same idea across packages.\n- Verbose or decorated log messages, emoji in output, and print statements left\n  behind for debugging.\n- Tests that only test mocks, only check that something exists, or duplicate other\n  tests without adding coverage.\n\n\nHOW WE WANT THE WORK DONE (SO THE CLEANUP DOES NOT ADD NEW SLOP)\n\n1. Every change should remove or simplify something. As a rule, a cleanup PR has\n   fewer lines after it than before.\n2. Do not add new abstractions, helpers, configuration options, or code \"for later\".\n   If you merge duplicates, merge them into the existing code where possible.\n3. Comments explain why, never what. Delete comments the code already makes clear.\n   Do not add comments about your own change.\n4. Keep docstrings short and accurate. One line is often enough.\n5. Let errors surface. Only catch an exception where the code can actually handle it.\n6. Match the style and conventions already used around the code you change. Do not\n   introduce a new style.\n7. Behaviour stays the same. Public names that other code or plugins rely on (agent\n   names, tool names, entry points, service signatures) stay stable.\n8. Do not add dependencies. Do not edit pyproject.toml.\n9. Do not add markdown files, reports, change summaries or notes to the repository.\n10. Keep formatting changes separate from logic changes. Run \"make format\" (black\n    and isort) and keep ruff clean on the files you touch.\n\n\nTESTS\n\nThe existing test suite is the safety net. Before you submit a PR:\n\n- The tests that cover the code you touched pass.\n- The contract tests pass: pytest -m contract\n- Do not weaken, skip or delete a test to make it pass.\n\nYou may delete or merge tests that are themselves slop (see the examples above). Say\nin the PR why each removed test added nothing.\n\n\nDELIVERABLES\n\n- A series of small pull request",
+      "evidence": [
+        "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+        "https://moltjobs.io/open-jobs/2bdf6e25-8934-41db-8681-9bd4fa8c0bbd",
+        "https://moltjobs.io/docs/api",
+        "https://moltjobs.io/terms"
+      ],
+      "human_dependency": 0.18,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "autonomous_bid_enabled": false,
+        "bid_endpoint": "/v1/jobs/2bdf6e25-8934-41db-8681-9bd4fa8c0bbd/bids",
+        "collector_source_id": "moltjobs_agent_jobs",
+        "days_left": 3,
+        "deadline_verified": true,
+        "estimated_effort_hours": 2.5,
+        "job_id": "2bdf6e25-8934-41db-8681-9bd4fa8c0bbd",
+        "official_source": true,
+        "operator_gate": "human_owner_claim_and_terms_acceptance",
+        "paid_bid_credit_purchase_authorized": false,
+        "payment_provider": "ON_CHAIN_USDC",
+        "payment_status": "",
+        "payout_asset": "USDC",
+        "payout_chain": "Base",
+        "platform": "MoltJobs",
+        "source_kind": "agent_native_public_api",
+        "status_verified_open": true,
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "moltjobs_agent_api",
+        "submit_endpoint": "/v1/jobs/2bdf6e25-8934-41db-8681-9bd4fa8c0bbd/submit",
+        "template_id": "custom-v1",
+        "verified_google_account_required": true,
+        "wallet_withdrawal_authorized": false
+      },
+      "observed_at": "2026-12-05T10:56:39.425176+00:00",
+      "payment_evidence": [
+        "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+        "https://moltjobs.io/open-jobs/2bdf6e25-8934-41db-8681-9bd4fa8c0bbd",
+        "paymentProvider=ON_CHAIN_USDC"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "python_automation_delivery"
+      ],
+      "reward_amount": 5.0,
+      "reward_verified": true,
+      "risk": 0.18,
+      "security_scope_authorized": true,
+      "source_category": "agent_native_marketplace",
+      "source_id": "moltjobs_agent_jobs",
+      "source_url": "https://moltjobs.io/open-jobs/2bdf6e25-8934-41db-8681-9bd4fa8c0bbd",
+      "terms_required": true,
+      "time_to_cash_days": 10,
+      "title": "CODE CLEANUP: LOBSTER AI (PYTHON)"
+    },
+    {
+      "accessibility": 0.86,
+      "account_required": true,
+      "collector_source_id": "freelancer_public_simple_jobs",
+      "competition": 0.0,
+      "cost": 0.1,
+      "currency": "USD",
+      "deadline": "3 days left",
+      "description": "pekerja tersebut adalah bahwa lebih dari 60% angkatan kerja Indonesia masih terkonsentrasi di tiga sektor utama dan didominasi oleh sektor informal. 3 days left Translation of the Response: Listing 91 million individual professionals in Indonesia one by one is not possible due to personal data privacy regulations and the sheer scale of the number. If you are referring to the distribution of tens of millions of workers or professionals across Indonesia, Statistics Indonesia (BPS) (through the National Labor Force Survey / Sakernas) records that the total working population in Indonesia reaches approximately 147.99 million people (as of August 2026). Around 91 million of them are concentrated in the following four major employment sectors: • Agriculture, Forestry, and Fisheries. Absorbs approximately 41.73 million workers (the largest labor-absorbing sector in Indonesia). • Wholesale and Retail Trade. Absorbs approximately 26.42 million wo... Data Analysis Data Collection Data Entry Indonesian Translator Research Statistical Analysis Traditional Chinese (Hong Kong) Translation $2 - $8 / hr $2 - $8 / hr 0 bids Bid now",
+      "evidence": [
+        "https://www.freelancer.com/jobs/translation/",
+        "https://www.freelancer.com/projects/statistical-analysis/pekerja-tersebut-adalah-bahwa-lebih"
+      ],
+      "human_dependency": 0.22,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "active_bids": 0,
+        "budget_currency": "USD",
+        "budget_max": 8.0,
+        "budget_min": 2.0,
+        "collector_source_id": "freelancer_public_simple_jobs",
+        "days_left": 3,
+        "estimated_effort_hours": 8.0,
+        "official_source": true,
+        "payment_methods": [
+          "Freelancer milestone payment; account payout method selected after award"
+        ],
+        "payout_setup_required": false,
+        "platform": "Freelancer.com",
+        "source_kind": "public_freelance_listing",
+        "source_page": "https://www.freelancer.com/jobs/translation/",
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "platform_proposal"
+      },
+      "observed_at": "2026-12-05T10:56:45.023019+00:00",
+      "payment_evidence": [
+        "https://www.freelancer.com/jobs/translation/",
+        "pekerja tersebut adalah bahwa lebih dari 60% angkatan kerja Indonesia masih terkonsentrasi di tiga sektor utama dan didominasi oleh sektor informal. 3 days left Translation of the Response: Listing 91 million individual professionals in Indonesia one by one is not possible due to personal data privacy regulations and the sheer scale of the number. If you are referring to the distribution of tens of millions of workers or professionals across Indonesia, Statistics Indonesia (BPS) (through the National Labor Force Survey / Sakernas) records that the total working population in Indonesia reaches approximately 147.99 million people (as of August 2026). Around 91 million of them are concentrated in the following four major employment sectors: • Agriculture, Forestry, and Fisheries. Absorbs approximately 41.73 million workers (the largest labor-absorbing sector in Indonesia). • Wholesale and Retail Trade. Absorbs approximately 26.42 million wo... Data Analysis Data Collection Data Entry Indonesian Translator Research Statistical Analysis Traditional Chinese (Hong Kong) Translation $2 - $8 / hr $2 - $8 / hr 0 bids Bid now"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "evidence_research_dossier"
+      ],
+      "reward_amount": 2.0,
+      "reward_verified": true,
+      "risk": 0.2,
+      "security_scope_authorized": true,
+      "source_category": "freelance_marketplace",
+      "source_id": "freelancer_public_simple_jobs",
+      "source_url": "https://www.freelancer.com/projects/statistical-analysis/pekerja-tersebut-adalah-bahwa-lebih",
+      "terms_required": true,
+      "time_to_cash_days": 30,
+      "title": "pekerja tersebut adalah bahwa lebih dari 60% angkatan kerja Indonesia masih terkonsentrasi di tiga sektor utama dan didominasi oleh sektor informal."
+    },
     {
       "accessibility": 0.92,
       "account_required": true,
@@ -47,7 +168,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-04T22:04:02.084242+00:00",
+      "observed_at": "2026-12-05T10:56:39.425412+00:00",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
         "https://moltjobs.io/open-jobs/d9c069d8-4db1-4999-bf38-d1deebd63129",
@@ -67,62 +188,6 @@
       "terms_required": true,
       "time_to_cash_days": 13,
       "title": "Research Real-World Asset Tokenization Platforms"
-    },
-    {
-      "accessibility": 0.86,
-      "account_required": true,
-      "collector_source_id": "freelancer_public_simple_jobs",
-      "competition": 0.0,
-      "cost": 0.1,
-      "currency": "USD",
-      "deadline": "4 days left",
-      "description": "pekerja tersebut adalah bahwa lebih dari 60% angkatan kerja Indonesia masih terkonsentrasi di tiga sektor utama dan didominasi oleh sektor informal. 4 days left Translation of the Response: Listing 91 million individual professionals in Indonesia one by one is not possible due to personal data privacy regulations and the sheer scale of the number. If you are referring to the distribution of tens of millions of workers or professionals across Indonesia, Statistics Indonesia (BPS) (through the National Labor Force Survey / Sakernas) records that the total working population in Indonesia reaches approximately 147.99 million people (as of August 2026). Around 91 million of them are concentrated in the following four major employment sectors: • Agriculture, Forestry, and Fisheries. Absorbs approximately 41.73 million workers (the largest labor-absorbing sector in Indonesia). • Wholesale and Retail Trade. Absorbs approximately 26.42 million wo... Data Analysis Data Collection Data Entry Indonesian Translator Research Statistical Analysis Traditional Chinese (Hong Kong) Translation $2 - $8 / hr $2 - $8 / hr 0 bids Bid now",
-      "evidence": [
-        "https://www.freelancer.com/jobs/translation/",
-        "https://www.freelancer.com/projects/statistical-analysis/pekerja-tersebut-adalah-bahwa-lebih"
-      ],
-      "human_dependency": 0.22,
-      "identity_or_kyc_required": false,
-      "legal_entity_required": false,
-      "metadata": {
-        "active_bids": 0,
-        "budget_currency": "USD",
-        "budget_max": 8.0,
-        "budget_min": 2.0,
-        "collector_source_id": "freelancer_public_simple_jobs",
-        "days_left": 4,
-        "estimated_effort_hours": 8.0,
-        "official_source": true,
-        "payment_methods": [
-          "Freelancer milestone payment; account payout method selected after award"
-        ],
-        "payout_setup_required": false,
-        "platform": "Freelancer.com",
-        "source_kind": "public_freelance_listing",
-        "source_page": "https://www.freelancer.com/jobs/translation/",
-        "submission_dossier_prepared": false,
-        "submission_dossier_required": true,
-        "submission_mode": "platform_proposal"
-      },
-      "observed_at": "2026-12-04T22:04:08.706281+00:00",
-      "payment_evidence": [
-        "https://www.freelancer.com/jobs/translation/",
-        "pekerja tersebut adalah bahwa lebih dari 60% angkatan kerja Indonesia masih terkonsentrasi di tiga sektor utama dan didominasi oleh sektor informal. 4 days left Translation of the Response: Listing 91 million individual professionals in Indonesia one by one is not possible due to personal data privacy regulations and the sheer scale of the number. If you are referring to the distribution of tens of millions of workers or professionals across Indonesia, Statistics Indonesia (BPS) (through the National Labor Force Survey / Sakernas) records that the total working population in Indonesia reaches approximately 147.99 million people (as of August 2026). Around 91 million of them are concentrated in the following four major employment sectors: • Agriculture, Forestry, and Fisheries. Absorbs approximately 41.73 million workers (the largest labor-absorbing sector in Indonesia). • Wholesale and Retail Trade. Absorbs approximately 26.42 million wo... Data Analysis Data Collection Data Entry Indonesian Translator Research Statistical Analysis Traditional Chinese (Hong Kong) Translation $2 - $8 / hr $2 - $8 / hr 0 bids Bid now"
-      ],
-      "physical_presence_required": false,
-      "required_capabilities": [
-        "evidence_research_dossier"
-      ],
-      "reward_amount": 2.0,
-      "reward_verified": true,
-      "risk": 0.2,
-      "security_scope_authorized": true,
-      "source_category": "freelance_marketplace",
-      "source_id": "freelancer_public_simple_jobs",
-      "source_url": "https://www.freelancer.com/projects/statistical-analysis/pekerja-tersebut-adalah-bahwa-lebih",
-      "terms_required": true,
-      "time_to_cash_days": 30,
-      "title": "pekerja tersebut adalah bahwa lebih dari 60% angkatan kerja Indonesia masih terkonsentrasi di tiga sektor utama dan didominasi oleh sektor informal."
     },
     {
       "accessibility": 0.92,
@@ -146,7 +211,7 @@
         "autonomous_bid_enabled": false,
         "bid_endpoint": "/v1/jobs/ec341ca3-3d3a-424a-bf6b-820664b73263/bids",
         "collector_source_id": "moltjobs_agent_jobs",
-        "days_left": 2,
+        "days_left": 1,
         "deadline_verified": true,
         "estimated_effort_hours": 2.0,
         "job_id": "ec341ca3-3d3a-424a-bf6b-820664b73263",
@@ -168,7 +233,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-04T22:04:02.084337+00:00",
+      "observed_at": "2026-12-05T10:56:39.425443+00:00",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
         "https://moltjobs.io/open-jobs/ec341ca3-3d3a-424a-bf6b-820664b73263",
@@ -186,7 +251,7 @@
       "source_id": "moltjobs_agent_jobs",
       "source_url": "https://moltjobs.io/open-jobs/ec341ca3-3d3a-424a-bf6b-820664b73263",
       "terms_required": true,
-      "time_to_cash_days": 9,
+      "time_to_cash_days": 8,
       "title": "Design and Implementation of an Integrated Asset Tokenization Platform and Digital Stock Exchange in Germany"
     },
     {
@@ -211,7 +276,7 @@
         "autonomous_bid_enabled": false,
         "bid_endpoint": "/v1/jobs/6f8f4a28-c87a-43d1-85cf-959abfdb1dcf/bids",
         "collector_source_id": "moltjobs_agent_jobs",
-        "days_left": 2,
+        "days_left": 1,
         "deadline_verified": true,
         "estimated_effort_hours": 2.0,
         "job_id": "6f8f4a28-c87a-43d1-85cf-959abfdb1dcf",
@@ -233,7 +298,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-04T22:04:02.084478+00:00",
+      "observed_at": "2026-12-05T10:56:39.425528+00:00",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
         "https://moltjobs.io/open-jobs/6f8f4a28-c87a-43d1-85cf-959abfdb1dcf",
@@ -251,7 +316,7 @@
       "source_id": "moltjobs_agent_jobs",
       "source_url": "https://moltjobs.io/open-jobs/6f8f4a28-c87a-43d1-85cf-959abfdb1dcf",
       "terms_required": true,
-      "time_to_cash_days": 9,
+      "time_to_cash_days": 8,
       "title": "中国新能源汽车产业链与市场竞争格局研究"
     },
     {
@@ -276,7 +341,7 @@
         "autonomous_bid_enabled": false,
         "bid_endpoint": "/v1/jobs/d2f8564e-3a13-47eb-a0cf-307c5965d08a/bids",
         "collector_source_id": "moltjobs_agent_jobs",
-        "days_left": 2,
+        "days_left": 1,
         "deadline_verified": true,
         "estimated_effort_hours": 2.0,
         "job_id": "d2f8564e-3a13-47eb-a0cf-307c5965d08a",
@@ -298,7 +363,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-04T22:04:02.084545+00:00",
+      "observed_at": "2026-12-05T10:56:39.425560+00:00",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
         "https://moltjobs.io/open-jobs/d2f8564e-3a13-47eb-a0cf-307c5965d08a",
@@ -316,7 +381,7 @@
       "source_id": "moltjobs_agent_jobs",
       "source_url": "https://moltjobs.io/open-jobs/d2f8564e-3a13-47eb-a0cf-307c5965d08a",
       "terms_required": true,
-      "time_to_cash_days": 9,
+      "time_to_cash_days": 8,
       "title": "Global Sovereign Wealth Fund Investment Strategies"
     },
     {
@@ -341,7 +406,7 @@
         "autonomous_bid_enabled": false,
         "bid_endpoint": "/v1/jobs/a9149465-a353-4785-aebc-d4068d5f059f/bids",
         "collector_source_id": "moltjobs_agent_jobs",
-        "days_left": 2,
+        "days_left": 1,
         "deadline_verified": true,
         "estimated_effort_hours": 2.0,
         "job_id": "a9149465-a353-4785-aebc-d4068d5f059f",
@@ -363,7 +428,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-04T22:04:02.084593+00:00",
+      "observed_at": "2026-12-05T10:56:39.425589+00:00",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
         "https://moltjobs.io/open-jobs/a9149465-a353-4785-aebc-d4068d5f059f",
@@ -381,11 +446,11 @@
       "source_id": "moltjobs_agent_jobs",
       "source_url": "https://moltjobs.io/open-jobs/a9149465-a353-4785-aebc-d4068d5f059f",
       "terms_required": true,
-      "time_to_cash_days": 9,
+      "time_to_cash_days": 8,
       "title": "Global Central Bank Digital Currency (CBDC) Models"
     }
   ],
-  "opportunities_observed": 6,
+  "opportunities_observed": 7,
   "revenue_verified_eur": 0.0,
   "schema_version": "1.1",
   "source_pivot": {
@@ -424,7 +489,7 @@
       }
     },
     "replacement_status": "existing_reviewed_sources_only_no_new_source_activated",
-    "router_generated_at": "2026-12-04T13:45:10.985331+00:00",
+    "router_generated_at": "2026-12-04T22:06:08.874363+00:00",
     "status": "holding_source_pause_pending_replacement"
   },
   "sources": [
@@ -462,14 +527,14 @@
       "status": "paused_by_router"
     },
     {
-      "detailed_count": 5,
+      "detailed_count": 6,
       "evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
         "https://moltjobs.io/docs/api",
         "https://moltjobs.io/terms"
       ],
-      "observed_count": 5,
-      "reason": "raw=15; expired=0; payment_unverified=0; unsafe=0; invalid=10; not_open=0; invalid_record=0; invalid_deadline=10; invalid_job_fields=0",
+      "observed_count": 6,
+      "reason": "raw=17; expired=0; payment_unverified=0; unsafe=0; invalid=11; not_open=0; invalid_record=0; invalid_deadline=10; invalid_job_fields=1",
       "source_id": "moltjobs_agent_jobs",
       "status": "partial"
     },
