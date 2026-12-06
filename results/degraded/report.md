@@ -1,7 +1,7 @@
 ## Louis OS — mode dégradé sans VM
 
 - Runtime : healthy
-- Dernier cycle : 2026-12-05T21:58:37.128909+00:00
+- Dernier cycle : 2026-12-06T10:38:18.694408+00:00
 - Résultat : no_eligible_candidate
 - Missions inspectées : 30 ; éligibles : 0
 - Soumissions vérifiées dans ce cycle : 0
@@ -12,9 +12,9 @@
 - Paquet disponible pour revue : False
 - Dossier marché préparé pour revue : aucun
 - Dossiers déjà préparés hors sélection : []
-- Erreurs du relais marché : []
+- Erreurs du relais marché : ['market_selection_mismatch']
 - Registres présents ou manquants (absence ≠ registre vide) : {'intents': 'missing', 'degraded_receipts': 'missing', 'submission_receipts': 'missing', 'external_action_receipts': 'present'}
-- Suite du pilote : review_tracking_issue_and_wait_for_qualified_candidate
+- Suite du pilote : repair_market_handoff_evidence
 - Relais conversationnel : results/degraded/operator-briefing.json ; docs/github-operator-handoff.md
 - Le pilote connecté agit pendant une conversation active ; aucun réveil automatique.
 
