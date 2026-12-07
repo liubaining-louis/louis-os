@@ -67,10 +67,10 @@
   "decision_counts": {
     "capability_build": 11,
     "executable_now": 0,
-    "prepare_then_gate": 4,
+    "prepare_then_gate": 3,
     "rejected": 0
   },
-  "generated_at": "2026-12-06T21:59:19.326941+00:00",
+  "generated_at": "2026-12-07T11:48:48.291326+00:00",
   "mission_prompt": "docs/prompts/UNIVERSAL_MARKET_MONETIZATION.md",
   "mission_prompt_sha256": "e6bbb8f2671b20ba5b951b0df3182aed027f8efa027739735f8c3617507a5890",
   "opportunities": [
@@ -408,7 +408,7 @@
         "missing_capabilities": [],
         "next_action": "prepare_complete_submission_dossier_then_request_minimal_external_authorization",
         "opportunity_id": "market-cea69f170bf6b8e4",
-        "score": 66.11,
+        "score": 66.52,
         "status": "prepare_then_gate"
       },
       "description": "Repository: https://github.com/the-omics-os/lobster\n\n\nABOUT THE PROJECT\n\nLobster AI is an open-source multi-agent framework for bioinformatics. A supervisor\nroutes requests to specialist agents for single-cell and bulk RNA-seq, genomics,\nproteomics, metabolomics, literature search and more. The Python code base is large:\na core SDK in lobster/, about ten agent packages in packages/, and an extensive test\nsuite in tests/.\n\nMuch of the code was written quickly, and a lot of it with AI assistance. It works,\nbut it has collected noise: code that is longer, more defensive, more repetitive and\nmore heavily commented than it needs to be. We want it to read like code written by a\ncareful senior engineer.\n\n\nTHE JOB\n\nGo through the Python code in the repository and clean it up. Make it shorter,\nclearer and more consistent without changing what it does.\n\nYou decide what to work on and in what order. We want you to find the problems\nyourself, not work through a checklist from us. The examples below are only meant to\nshow the kind of thing we mean.\n\nIn scope: all Python code under lobster/, packages/ and tests/.\nOut of scope: the Go terminal UI (lobster-tui/), non-Python files, dependency changes.\n\n\nEXAMPLES OF WHAT WE MEAN BY AI SLOP\n\nThese are illustrations, not a complete list. Look at the code and judge for yourself.\n\n- Comments that repeat what the next line already says, section banners, and\n  comments that describe a past change (\"Updated to use X\", \"Fixed bug\").\n- Docstrings that restate the function name or the parameter types from the\n  signature, or that are longer than the function.\n- try/except blocks that catch Exception and swallow, log or re-wrap the error\n  without a reason.\n- Defensive checks for states that cannot happen: needless hasattr, isinstance,\n  \"is None\" and empty-collection guards.\n- Duplicate helpers, and functions or services that are near copies of each other.\n- Dead code: unused functions, parameters, imports, branches and flags, and \"for\n  future use\" options.\n- Abstractions with one caller: wrappers, managers, factories and base classes that\n  add a layer but no value.\n- Inconsistent naming and patterns for the same idea across packages.\n- Verbose or decorated log messages, emoji in output, and print statements left\n  behind for debugging.\n- Tests that only test mocks, only check that something exists, or duplicate other\n  tests without adding coverage.\n\n\nHOW WE WANT THE WORK DONE (SO THE CLEANUP DOES NOT ADD NEW SLOP)\n\n1. Every change should remove or simplify something. As a rule, a cleanup PR has\n   fewer lines after it than before.\n2. Do not add new abstractions, helpers, configuration options, or code \"for later\".\n   If you merge duplicates, merge them into the existing code where possible.\n3. Comments explain why, never what. Delete comments the code already makes clear.\n   Do not add comments about your own change.\n4. Keep docstrings short and accurate. One line is often enough.\n5. Let errors surface. Only catch an exception where the code can actually handle it.\n6. Match the style and conventions already used around the code you change. Do not\n   introduce a new style.\n7. Behaviour stays the same. Public names that other code or plugins rely on (agent\n   names, tool names, entry points, service signatures) stay stable.\n8. Do not add dependencies. Do not edit pyproject.toml.\n9. Do not add markdown files, reports, change summaries or notes to the repository.\n10. Keep formatting changes separate from logic changes. Run \"make format\" (black\n    and isort) and keep ruff clean on the files you touch.\n\n\nTESTS\n\nThe existing test suite is the safety net. Before you submit a PR:\n\n- The tests that cover the code you touched pass.\n- The contract tests pass: pytest -m contract\n- Do not weaken, skip or delete a test to make it pass.\n\nYou may delete or merge tests that are themselves slop (see the examples above). Say\nin the PR why each removed test added nothing.\n\n\nDELIVERABLES\n\n- A series of small pull request",
@@ -424,7 +424,7 @@
       "metadata": {
         "autonomous_bid_enabled": false,
         "bid_endpoint": "/v1/jobs/2bdf6e25-8934-41db-8681-9bd4fa8c0bbd/bids",
-        "days_left": 2,
+        "days_left": 1,
         "deadline_verified": true,
         "estimated_effort_hours": 2.5,
         "job_id": "2bdf6e25-8934-41db-8681-9bd4fa8c0bbd",
@@ -446,7 +446,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-06T21:59:10.630605+00:00",
+      "observed_at": "2026-12-07T11:48:38.974010+00:00",
       "opportunity_id": "market-cea69f170bf6b8e4",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
@@ -465,7 +465,7 @@
       "source_id": "moltjobs_agent_jobs",
       "source_url": "https://moltjobs.io/open-jobs/2bdf6e25-8934-41db-8681-9bd4fa8c0bbd",
       "terms_required": true,
-      "time_to_cash_days": 9,
+      "time_to_cash_days": 8,
       "title": "CODE CLEANUP: LOBSTER AI (PYTHON)"
     },
     {
@@ -530,7 +530,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-06T21:59:10.630819+00:00",
+      "observed_at": "2026-12-07T11:48:38.974225+00:00",
       "opportunity_id": "market-18be961d6a7eb28e",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
@@ -869,7 +869,7 @@
       "competition": 0.0,
       "cost": 0.1,
       "currency": "USD",
-      "deadline": "6 days left",
+      "deadline": "5 days left",
       "decision": {
         "blockers": [
           "capability_missing:translation_delivery",
@@ -878,7 +878,7 @@
         ],
         "evidence": [
           "https://www.freelancer.com/jobs/translation/",
-          "Hindi-Telugu Translation Quality Review 6 days left I have a batch of AI-generated Hindi sentences that have already been rendered into Telugu. The material is casual, everyday conversation—nothing technical or overly formal. I now need a native-level reviewer who can read each pair, confirm that the original meaning is preserved, make sure the Telugu flows naturally, and tidy up any spelling or grammar slips along the way. Whenever you run into a line that feels off, please rewrite it with a clearer, more idiomatic Telugu alternative rather than merely flagging the problem. A short note on why you changed it is welcome but not essential; the key deliverable is the improved sentence itself. I’ll provide everything in a Google Sheet, and I’d like your revisions entered directly in an adjacent column so I can track changes... AI Content Editing AI Content Writing Audio Services Content Writing Hindi Translator Proofreading Translation $8 - $13 / hr $8 - $13 / hr 0 bids Bid now",
+          "Hindi-Telugu Translation Quality Review 5 days left I have a batch of AI-generated Hindi sentences that have already been rendered into Telugu. The material is casual, everyday conversation—nothing technical or overly formal. I now need a native-level reviewer who can read each pair, confirm that the original meaning is preserved, make sure the Telugu flows naturally, and tidy up any spelling or grammar slips along the way. Whenever you run into a line that feels off, please rewrite it with a clearer, more idiomatic Telugu alternative rather than merely flagging the problem. A short note on why you changed it is welcome but not essential; the key deliverable is the improved sentence itself. I’ll provide everything in a Google Sheet, and I’d like your revisions entered directly in an adjacent column so I can track changes... AI Content Editing AI Content Writing Audio Services Content Writing Hindi Translator Proofreading Translation $8 - $13 / hr $8 - $13 / hr 0 bids Bid now",
           "https://www.freelancer.com/projects/ai-content-editing/hindi-telugu-translation-quality-review"
         ],
         "human_action_minimal": "none",
@@ -888,7 +888,7 @@
         "score": 60.75,
         "status": "rejected"
       },
-      "description": "Hindi-Telugu Translation Quality Review 6 days left I have a batch of AI-generated Hindi sentences that have already been rendered into Telugu. The material is casual, everyday conversation—nothing technical or overly formal. I now need a native-level reviewer who can read each pair, confirm that the original meaning is preserved, make sure the Telugu flows naturally, and tidy up any spelling or grammar slips along the way. Whenever you run into a line that feels off, please rewrite it with a clearer, more idiomatic Telugu alternative rather than merely flagging the problem. A short note on why you changed it is welcome but not essential; the key deliverable is the improved sentence itself. I’ll provide everything in a Google Sheet, and I’d like your revisions entered directly in an adjacent column so I can track changes... AI Content Editing AI Content Writing Audio Services Content Writing Hindi Translator Proofreading Translation $8 - $13 / hr $8 - $13 / hr 0 bids Bid now",
+      "description": "Hindi-Telugu Translation Quality Review 5 days left I have a batch of AI-generated Hindi sentences that have already been rendered into Telugu. The material is casual, everyday conversation—nothing technical or overly formal. I now need a native-level reviewer who can read each pair, confirm that the original meaning is preserved, make sure the Telugu flows naturally, and tidy up any spelling or grammar slips along the way. Whenever you run into a line that feels off, please rewrite it with a clearer, more idiomatic Telugu alternative rather than merely flagging the problem. A short note on why you changed it is welcome but not essential; the key deliverable is the improved sentence itself. I’ll provide everything in a Google Sheet, and I’d like your revisions entered directly in an adjacent column so I can track changes... AI Content Editing AI Content Writing Audio Services Content Writing Hindi Translator Proofreading Translation $8 - $13 / hr $8 - $13 / hr 0 bids Bid now",
       "evidence": [
         "https://www.freelancer.com/jobs/translation/",
         "https://www.freelancer.com/projects/ai-content-editing/hindi-telugu-translation-quality-review"
@@ -902,7 +902,7 @@
         "budget_max": 13.0,
         "budget_min": 8.0,
         "capability_gap_allowed": false,
-        "days_left": 6,
+        "days_left": 5,
         "estimated_effort_hours": 8.0,
         "human_action_instructions": [],
         "official_source": true,
@@ -920,11 +920,11 @@
         "submission_dossier_required": true,
         "submission_mode": "platform_proposal"
       },
-      "observed_at": "2026-12-06T21:59:15.651823+00:00",
+      "observed_at": "2026-12-07T11:48:44.940159+00:00",
       "opportunity_id": "market-c8cec78f66004ccc",
       "payment_evidence": [
         "https://www.freelancer.com/jobs/translation/",
-        "Hindi-Telugu Translation Quality Review 6 days left I have a batch of AI-generated Hindi sentences that have already been rendered into Telugu. The material is casual, everyday conversation—nothing technical or overly formal. I now need a native-level reviewer who can read each pair, confirm that the original meaning is preserved, make sure the Telugu flows naturally, and tidy up any spelling or grammar slips along the way. Whenever you run into a line that feels off, please rewrite it with a clearer, more idiomatic Telugu alternative rather than merely flagging the problem. A short note on why you changed it is welcome but not essential; the key deliverable is the improved sentence itself. I’ll provide everything in a Google Sheet, and I’d like your revisions entered directly in an adjacent column so I can track changes... AI Content Editing AI Content Writing Audio Services Content Writing Hindi Translator Proofreading Translation $8 - $13 / hr $8 - $13 / hr 0 bids Bid now"
+        "Hindi-Telugu Translation Quality Review 5 days left I have a batch of AI-generated Hindi sentences that have already been rendered into Telugu. The material is casual, everyday conversation—nothing technical or overly formal. I now need a native-level reviewer who can read each pair, confirm that the original meaning is preserved, make sure the Telugu flows naturally, and tidy up any spelling or grammar slips along the way. Whenever you run into a line that feels off, please rewrite it with a clearer, more idiomatic Telugu alternative rather than merely flagging the problem. A short note on why you changed it is welcome but not essential; the key deliverable is the improved sentence itself. I’ll provide everything in a Google Sheet, and I’d like your revisions entered directly in an adjacent column so I can track changes... AI Content Editing AI Content Writing Audio Services Content Writing Hindi Translator Proofreading Translation $8 - $13 / hr $8 - $13 / hr 0 bids Bid now"
       ],
       "physical_presence_required": false,
       "required_capabilities": [
@@ -940,80 +940,6 @@
       "terms_required": true,
       "time_to_cash_days": 30,
       "title": "Hindi-Telugu Translation Quality Review"
-    },
-    {
-      "accessibility": 0.86,
-      "account_required": true,
-      "canonical_url": "https://www.freelancer.com/projects/manufacturing/laundry-pod-formula-manufacturing-sop",
-      "competition": 0.0,
-      "cost": 0.1,
-      "currency": "USD",
-      "deadline": "6 days left",
-      "decision": {
-        "blockers": [
-          "account_required",
-          "terms_acceptance_required"
-        ],
-        "evidence": [
-          "https://www.freelancer.com/jobs/research-writing/",
-          "Laundry Pod Formula & Manufacturing SOP 6 days left Verified Looking for Laundry Pod Formula & Complete Manufacturing SOP We are HYDR, an Indian home-care brand looking for an experienced chemical formulator or laundry pod manufacturing expert. We need an already developed, commercially viable laundry pod detergent formula OR a complete technical SOP for developing and manufacturing laundry pods using PVA water-soluble film. What We Need 1. Complete Liquid Detergent Formula * Exact ingredients and percentages. * Surfactants and cleaning agents. * Dirt and stain removal ingredients. * Fabric softening agents. * Fragrance formulation. * Suitable viscosity and pH. * Low-foam cleaning performance for washing machines. 2. PVA Laundry Pod Manufacturing SOP * Suitable PVA film specifications. * Film moulding and cavity formation. * Detergent liq... Chemical Engineering Manufacturing Market Research Process Engineering Product Development Report Writing Research Writing Technical Documentation $6 - $16 $6 - $16 0 bids Bid now",
-          "https://www.freelancer.com/projects/manufacturing/laundry-pod-formula-manufacturing-sop"
-        ],
-        "human_action_minimal": "account_required, terms_acceptance_required",
-        "missing_capabilities": [],
-        "next_action": "prepare_complete_submission_dossier_then_request_minimal_external_authorization",
-        "opportunity_id": "market-2416cd2986c57b02",
-        "score": 60.74,
-        "status": "prepare_then_gate"
-      },
-      "description": "Laundry Pod Formula & Manufacturing SOP 6 days left Verified Looking for Laundry Pod Formula & Complete Manufacturing SOP We are HYDR, an Indian home-care brand looking for an experienced chemical formulator or laundry pod manufacturing expert. We need an already developed, commercially viable laundry pod detergent formula OR a complete technical SOP for developing and manufacturing laundry pods using PVA water-soluble film. What We Need 1. Complete Liquid Detergent Formula * Exact ingredients and percentages. * Surfactants and cleaning agents. * Dirt and stain removal ingredients. * Fabric softening agents. * Fragrance formulation. * Suitable viscosity and pH. * Low-foam cleaning performance for washing machines. 2. PVA Laundry Pod Manufacturing SOP * Suitable PVA film specifications. * Film moulding and cavity formation. * Detergent liq... Chemical Engineering Manufacturing Market Research Process Engineering Product Development Report Writing Research Writing Technical Documentation $6 - $16 $6 - $16 0 bids Bid now",
-      "evidence": [
-        "https://www.freelancer.com/jobs/research-writing/",
-        "https://www.freelancer.com/projects/manufacturing/laundry-pod-formula-manufacturing-sop"
-      ],
-      "human_dependency": 0.22,
-      "identity_or_kyc_required": false,
-      "legal_entity_required": false,
-      "metadata": {
-        "active_bids": 0,
-        "budget_currency": "USD",
-        "budget_max": 16.0,
-        "budget_min": 6.0,
-        "days_left": 6,
-        "dossier_preparation_blocked": "effort_exceeds_quick_win_limit",
-        "estimated_effort_hours": 8.0,
-        "official_source": true,
-        "payment_methods": [
-          "Freelancer milestone payment; account payout method selected after award"
-        ],
-        "payout_setup_required": false,
-        "platform": "Freelancer.com",
-        "source_kind": "public_freelance_listing",
-        "source_page": "https://www.freelancer.com/jobs/research-writing/",
-        "submission_dossier_prepared": false,
-        "submission_dossier_required": true,
-        "submission_mode": "platform_proposal"
-      },
-      "observed_at": "2026-12-06T21:59:13.655967+00:00",
-      "opportunity_id": "market-2416cd2986c57b02",
-      "payment_evidence": [
-        "https://www.freelancer.com/jobs/research-writing/",
-        "Laundry Pod Formula & Manufacturing SOP 6 days left Verified Looking for Laundry Pod Formula & Complete Manufacturing SOP We are HYDR, an Indian home-care brand looking for an experienced chemical formulator or laundry pod manufacturing expert. We need an already developed, commercially viable laundry pod detergent formula OR a complete technical SOP for developing and manufacturing laundry pods using PVA water-soluble film. What We Need 1. Complete Liquid Detergent Formula * Exact ingredients and percentages. * Surfactants and cleaning agents. * Dirt and stain removal ingredients. * Fabric softening agents. * Fragrance formulation. * Suitable viscosity and pH. * Low-foam cleaning performance for washing machines. 2. PVA Laundry Pod Manufacturing SOP * Suitable PVA film specifications. * Film moulding and cavity formation. * Detergent liq... Chemical Engineering Manufacturing Market Research Process Engineering Product Development Report Writing Research Writing Technical Documentation $6 - $16 $6 - $16 0 bids Bid now"
-      ],
-      "physical_presence_required": false,
-      "required_capabilities": [
-        "evidence_research_dossier"
-      ],
-      "reward_amount": 6.0,
-      "reward_verified": true,
-      "risk": 0.2,
-      "security_scope_authorized": true,
-      "source_category": "freelance_marketplace",
-      "source_id": "freelancer_public_simple_jobs",
-      "source_url": "https://www.freelancer.com/projects/manufacturing/laundry-pod-formula-manufacturing-sop",
-      "terms_required": true,
-      "time_to_cash_days": 30,
-      "title": "Laundry Pod Formula & Manufacturing SOP"
     },
     {
       "accessibility": 0.86,
@@ -1073,7 +999,7 @@
         "submission_dossier_required": true,
         "submission_mode": "platform_proposal"
       },
-      "observed_at": "2026-12-06T21:59:11.040968+00:00",
+      "observed_at": "2026-12-07T11:48:39.951737+00:00",
       "opportunity_id": "market-ee1add9b7ce6b28f",
       "payment_evidence": [
         "https://www.freelancer.com/jobs/data-entry/",
@@ -1095,7 +1021,7 @@
       "title": "Freight Dispatcher / Carrier Caller — Must Already Have Drivers — $3-$6/hr"
     }
   ],
-  "opportunity_count": 15,
+  "opportunity_count": 14,
   "rejected_inputs": [],
   "schema_version": "1.0",
   "source_states": [
@@ -1296,7 +1222,7 @@
         "https://www.freelancer.com/jobs/translation/",
         "https://www.freelancer.com/jobs/proofreading/"
       ],
-      "observed_count": 3,
+      "observed_count": 2,
       "reason": "",
       "source_id": "freelancer_public_simple_jobs",
       "status": "ok"
