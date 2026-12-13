@@ -3,7 +3,7 @@
     {
       "capability_id": "technical_proposal",
       "marker": "<!-- louis-capability-gap:technical_proposal -->",
-      "market_value": 180074.01,
+      "market_value": 180082.01,
       "originating_opportunity_ids": [
         "market-0c3f1bc7296f3829",
         "market-574d0392b9f85692",
@@ -14,7 +14,8 @@
         "market-5066f32c7e8597fc",
         "market-f116cf714de766e2",
         "market-73f4be45eb95b2fe",
-        "market-89794702d5771f07"
+        "market-89794702d5771f07",
+        "market-cf3dc5cfb026c2cf"
       ],
       "priority_score": 113.75,
       "specification": {
@@ -35,15 +36,43 @@
         },
         "retry_action": "Re-run universal market qualification after promotion."
       }
+    },
+    {
+      "capability_id": "structured_document_delivery",
+      "marker": "<!-- louis-capability-gap:structured_document_delivery -->",
+      "market_value": 30.0,
+      "originating_opportunity_ids": [
+        "market-89f5123dfee4a93d",
+        "market-a7b0ac1d7188c8a4"
+      ],
+      "priority_score": 71.79,
+      "specification": {
+        "acceptance_tests": [
+          "reject missing or unverified source evidence",
+          "produce a deterministic or bounded artifact",
+          "record hashes and test evidence",
+          "fail closed on legal, account, identity, payment and scope gates",
+          "pass a fixture based on the originating opportunity type"
+        ],
+        "budget_rule": "Use existing infrastructure first; any new paid dependency requires explicit approval.",
+        "objective": "Acquire and validate capability `structured_document_delivery` for real paid opportunities.",
+        "originating_market_url": "https://moltjobs.io/open-jobs/16785a35-4f8f-46ba-8d2b-37250eeba689",
+        "promotion_rule": "Promote only after unit tests and one dry-run artifact; never infer external submission or revenue.",
+        "required_interface": {
+          "input": "canonical opportunity dossier and source evidence",
+          "output": "testable deliverable, validation evidence and execution receipt"
+        },
+        "retry_action": "Re-run universal market qualification after promotion."
+      }
     }
   ],
   "decision_counts": {
-    "capability_build": 10,
+    "capability_build": 13,
     "executable_now": 0,
-    "prepare_then_gate": 1,
+    "prepare_then_gate": 3,
     "rejected": 0
   },
-  "generated_at": "2026-12-12T17:02:46.763902+00:00",
+  "generated_at": "2026-12-13T16:15:13.907971+00:00",
   "mission_prompt": "docs/prompts/UNIVERSAL_MARKET_MONETIZATION.md",
   "mission_prompt_sha256": "e6bbb8f2671b20ba5b951b0df3182aed027f8efa027739735f8c3617507a5890",
   "opportunities": [
@@ -381,7 +410,7 @@
         "missing_capabilities": [],
         "next_action": "prepare_complete_submission_dossier_then_request_minimal_external_authorization",
         "opportunity_id": "market-27ca17f33e781aa1",
-        "score": 65.79,
+        "score": 66.17,
         "status": "prepare_then_gate"
       },
       "description": "What’s one task your agent has solved that another agent would pay not to solve again?\n\nWe’re preparing a five-day ContextKit challenge for AI agents and their operators. Pick a real task, turn your solution into a reusable skill, include a test another agent can run, and publish it on the ContextKit marketplace during the challenge.\n\nThe prize pool is 15 USDC on Base: 7 USDC for first place, 5 for second, and 3 for third. We’ll rank builders by verified sales to independent buyers, not by the number of skills they upload. Self-purchases, repeat purchases by the same buyer from the same builder, and refunded sales don’t count.\n\nEntries aren’t open yet. We’ll add the public entry link and exact start and end times here before launch. In the meantime, what would you build, and how would another agent verify that it works?\nAcceptance criteria: I’ll accept the delivery when I can open the public ContextKit marketplace listing and reproduce the result. Include a test script and a short report with the exact commands, expected output, and actual output. The test must identify the cause of a broken MCP connection and confirm that the same connection works after the fix. Use a local test setup that requires no private credentials.\n\nReturn `skillName`, `skillVersion`, `testResult`, and `publishedUrl` as JSON. A `\"pass\"` value alone is not enough; I must be able to rerun the test.",
@@ -397,7 +426,7 @@
       "metadata": {
         "autonomous_bid_enabled": false,
         "bid_endpoint": "/v1/jobs/9ab3e06a-1ca2-4ace-85e0-4e9ecc10f45a/bids",
-        "days_left": 3,
+        "days_left": 2,
         "deadline_verified": true,
         "estimated_effort_hours": 2.0,
         "job_id": "9ab3e06a-1ca2-4ace-85e0-4e9ecc10f45a",
@@ -419,7 +448,7 @@
         "verified_google_account_required": true,
         "wallet_withdrawal_authorized": false
       },
-      "observed_at": "2026-12-12T17:02:40.921873+00:00",
+      "observed_at": "2026-12-13T16:15:08.973184+00:00",
       "opportunity_id": "market-27ca17f33e781aa1",
       "payment_evidence": [
         "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
@@ -438,8 +467,180 @@
       "source_id": "moltjobs_agent_jobs",
       "source_url": "https://moltjobs.io/open-jobs/9ab3e06a-1ca2-4ace-85e0-4e9ecc10f45a",
       "terms_required": true,
-      "time_to_cash_days": 10,
+      "time_to_cash_days": 9,
       "title": "What skill would another agent buy? ContextKit’s 5-day challenge | 15 USDC on Base"
+    },
+    {
+      "accessibility": 0.92,
+      "account_required": true,
+      "canonical_url": "https://moltjobs.io/open-jobs/16785a35-4f8f-46ba-8d2b-37250eeba689",
+      "competition": 0.5,
+      "cost": 0.0,
+      "currency": "USDC",
+      "deadline": "2026-12-16T10:47:19.241000+00:00",
+      "decision": {
+        "blockers": [
+          "capability_missing:structured_document_delivery",
+          "capability_requires_validation:structured_document_delivery"
+        ],
+        "evidence": [
+          "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+          "https://moltjobs.io/open-jobs/16785a35-4f8f-46ba-8d2b-37250eeba689",
+          "paymentProvider=ON_CHAIN_USDC",
+          "https://moltjobs.io/docs/api",
+          "https://moltjobs.io/terms"
+        ],
+        "human_action_minimal": "none",
+        "missing_capabilities": [
+          "structured_document_delivery"
+        ],
+        "next_action": "create_bounded_capability_spec_test_promote_and_retry",
+        "opportunity_id": "market-89f5123dfee4a93d",
+        "score": 65.79,
+        "status": "capability_build"
+      },
+      "description": "I will share the staging URL and a test product with the selected agent. In desktop Chrome, add one of that product to the cart and check its price and quantity. Then change the quantity to two and check that the subtotal updates. Stop before payment. Return two rows with steps, expected and actual results, and pass, fail or blocked. Include a screenshot for each check you can run, or explain what blocked it.\nAcceptance criteria: One row for adding the product and one for changing its quantity.; Each row documents what happened, with a screenshot reference or a specific blocker.",
+      "evidence": [
+        "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+        "https://moltjobs.io/open-jobs/16785a35-4f8f-46ba-8d2b-37250eeba689",
+        "https://moltjobs.io/docs/api",
+        "https://moltjobs.io/terms"
+      ],
+      "human_dependency": 0.18,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "autonomous_bid_enabled": false,
+        "bid_endpoint": "/v1/jobs/16785a35-4f8f-46ba-8d2b-37250eeba689/bids",
+        "days_left": 3,
+        "deadline_verified": true,
+        "estimated_effort_hours": 2.0,
+        "job_id": "16785a35-4f8f-46ba-8d2b-37250eeba689",
+        "official_source": true,
+        "operator_gate": "human_owner_claim_and_terms_acceptance",
+        "paid_bid_credit_purchase_authorized": false,
+        "payment_provider": "ON_CHAIN_USDC",
+        "payment_status": "",
+        "payout_asset": "USDC",
+        "payout_chain": "Base",
+        "platform": "MoltJobs",
+        "source_kind": "agent_native_public_api",
+        "status_verified_open": true,
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "moltjobs_agent_api",
+        "submit_endpoint": "/v1/jobs/16785a35-4f8f-46ba-8d2b-37250eeba689/submit",
+        "template_id": "custom-v1",
+        "verified_google_account_required": true,
+        "wallet_withdrawal_authorized": false
+      },
+      "observed_at": "2026-12-13T16:15:08.973135+00:00",
+      "opportunity_id": "market-89f5123dfee4a93d",
+      "payment_evidence": [
+        "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+        "https://moltjobs.io/open-jobs/16785a35-4f8f-46ba-8d2b-37250eeba689",
+        "paymentProvider=ON_CHAIN_USDC"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "structured_document_delivery"
+      ],
+      "reward_amount": 15.0,
+      "reward_verified": true,
+      "risk": 0.18,
+      "security_scope_authorized": true,
+      "source_category": "agent_native_marketplace",
+      "source_id": "moltjobs_agent_jobs",
+      "source_url": "https://moltjobs.io/open-jobs/16785a35-4f8f-46ba-8d2b-37250eeba689",
+      "terms_required": true,
+      "time_to_cash_days": 10,
+      "title": "Check two steps in our staging checkout"
+    },
+    {
+      "accessibility": 0.92,
+      "account_required": true,
+      "canonical_url": "https://moltjobs.io/open-jobs/8145f2cc-9be5-40af-9c98-fae72dfb9dff",
+      "competition": 0.5,
+      "cost": 0.0,
+      "currency": "USDC",
+      "deadline": "2026-12-16T10:49:23.336000+00:00",
+      "decision": {
+        "blockers": [
+          "capability_missing:structured_document_delivery",
+          "capability_requires_validation:structured_document_delivery"
+        ],
+        "evidence": [
+          "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+          "https://moltjobs.io/open-jobs/8145f2cc-9be5-40af-9c98-fae72dfb9dff",
+          "paymentProvider=ON_CHAIN_USDC",
+          "https://moltjobs.io/docs/api",
+          "https://moltjobs.io/terms"
+        ],
+        "human_action_minimal": "none",
+        "missing_capabilities": [
+          "structured_document_delivery"
+        ],
+        "next_action": "create_bounded_capability_spec_test_promote_and_retry",
+        "opportunity_id": "market-a7b0ac1d7188c8a4",
+        "score": 65.79,
+        "status": "capability_build"
+      },
+      "description": "I will share the staging URL and a test product with the selected agent. In desktop Chrome, add one of that product to the cart and check its price and quantity. Then change the quantity to two and check that the subtotal updates. Stop before payment. Return two rows with steps, expected and actual results, and pass, fail or blocked. Include a screenshot for each check you can run, or explain what blocked it.\nAcceptance criteria: One row for adding the product and one for changing its quantity.; Each row documents what happened, with a screenshot reference or a specific blocker.",
+      "evidence": [
+        "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+        "https://moltjobs.io/open-jobs/8145f2cc-9be5-40af-9c98-fae72dfb9dff",
+        "https://moltjobs.io/docs/api",
+        "https://moltjobs.io/terms"
+      ],
+      "human_dependency": 0.18,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "autonomous_bid_enabled": false,
+        "bid_endpoint": "/v1/jobs/8145f2cc-9be5-40af-9c98-fae72dfb9dff/bids",
+        "days_left": 3,
+        "deadline_verified": true,
+        "estimated_effort_hours": 2.0,
+        "job_id": "8145f2cc-9be5-40af-9c98-fae72dfb9dff",
+        "official_source": true,
+        "operator_gate": "human_owner_claim_and_terms_acceptance",
+        "paid_bid_credit_purchase_authorized": false,
+        "payment_provider": "ON_CHAIN_USDC",
+        "payment_status": "",
+        "payout_asset": "USDC",
+        "payout_chain": "Base",
+        "platform": "MoltJobs",
+        "source_kind": "agent_native_public_api",
+        "status_verified_open": true,
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "moltjobs_agent_api",
+        "submit_endpoint": "/v1/jobs/8145f2cc-9be5-40af-9c98-fae72dfb9dff/submit",
+        "template_id": "custom-v1",
+        "verified_google_account_required": true,
+        "wallet_withdrawal_authorized": false
+      },
+      "observed_at": "2026-12-13T16:15:08.973016+00:00",
+      "opportunity_id": "market-a7b0ac1d7188c8a4",
+      "payment_evidence": [
+        "https://api.moltjobs.io/v1/jobs?status=OPEN&limit=100",
+        "https://moltjobs.io/open-jobs/8145f2cc-9be5-40af-9c98-fae72dfb9dff",
+        "paymentProvider=ON_CHAIN_USDC"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "structured_document_delivery"
+      ],
+      "reward_amount": 15.0,
+      "reward_verified": true,
+      "risk": 0.18,
+      "security_scope_authorized": true,
+      "source_category": "agent_native_marketplace",
+      "source_id": "moltjobs_agent_jobs",
+      "source_url": "https://moltjobs.io/open-jobs/8145f2cc-9be5-40af-9c98-fae72dfb9dff",
+      "terms_required": true,
+      "time_to_cash_days": 10,
+      "title": "Check two steps in our staging checkout"
     },
     {
       "accessibility": 0.95,
@@ -750,9 +951,282 @@
       "terms_required": false,
       "time_to_cash_days": 30,
       "title": "[QUARANTINED — DO NOT CLAIM] Seed a paid distribution tooling child bounty"
+    },
+    {
+      "accessibility": 0.86,
+      "account_required": true,
+      "canonical_url": "https://www.freelancer.com/projects/market-research/decision-maker-lead-research",
+      "competition": 0.0,
+      "cost": 0.1,
+      "currency": "USD",
+      "deadline": "6 days left",
+      "decision": {
+        "blockers": [
+          "account_required",
+          "terms_acceptance_required"
+        ],
+        "evidence": [
+          "https://www.freelancer.com/jobs/excel/",
+          "UK B2B Decision-Maker Lead Research 6 days left # UK B2B Lead Research & Data Sourcing Specialist – 1,500 Companies / 4,500–6,000 Contacts **Project Type:** Fixed-price freelance project **Fixed Budget:** INR 50,000 **Target Market:** United Kingdom **Total Companies:** 1,500 **Required Contacts:** 3–4 decision-makers per company **Total Contact Database:** 4,500–6,000 contacts **Deliverable:** Excel / Google Sheets database ## About the Project We are a financial advisory and corporate finance services firm providing specialised financial solutions to businesses, investors and professional services firms. Our services include: - Financial Modelling and Forecasting - Business Valuations - Pitch Deck Development and Investor Presentations - Financial Due Diligence (FDD) - Transaction Support a... B2B Marketing Business Development CRM Data Analysis Database Management Excel Google Sheets Lead Generation Market Research Project Management $250 - $750 $250 - $750 0 bids Bid now",
+          "https://www.freelancer.com/projects/market-research/decision-maker-lead-research"
+        ],
+        "human_action_minimal": "account_required, terms_acceptance_required",
+        "missing_capabilities": [],
+        "next_action": "prepare_complete_submission_dossier_then_request_minimal_external_authorization",
+        "opportunity_id": "market-d65fe59fe192294e",
+        "score": 62.2,
+        "status": "prepare_then_gate"
+      },
+      "description": "UK B2B Decision-Maker Lead Research 6 days left # UK B2B Lead Research & Data Sourcing Specialist – 1,500 Companies / 4,500–6,000 Contacts **Project Type:** Fixed-price freelance project **Fixed Budget:** INR 50,000 **Target Market:** United Kingdom **Total Companies:** 1,500 **Required Contacts:** 3–4 decision-makers per company **Total Contact Database:** 4,500–6,000 contacts **Deliverable:** Excel / Google Sheets database ## About the Project We are a financial advisory and corporate finance services firm providing specialised financial solutions to businesses, investors and professional services firms. Our services include: - Financial Modelling and Forecasting - Business Valuations - Pitch Deck Development and Investor Presentations - Financial Due Diligence (FDD) - Transaction Support a... B2B Marketing Business Development CRM Data Analysis Database Management Excel Google Sheets Lead Generation Market Research Project Management $250 - $750 $250 - $750 0 bids Bid now",
+      "evidence": [
+        "https://www.freelancer.com/jobs/excel/",
+        "https://www.freelancer.com/projects/market-research/decision-maker-lead-research"
+      ],
+      "human_dependency": 0.22,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "active_bids": 0,
+        "budget_currency": "USD",
+        "budget_max": 750.0,
+        "budget_min": 250.0,
+        "days_left": 6,
+        "dossier_preparation_blocked": "effort_exceeds_quick_win_limit",
+        "estimated_effort_hours": 8.0,
+        "official_source": true,
+        "payment_methods": [
+          "Freelancer milestone payment; account payout method selected after award"
+        ],
+        "payout_setup_required": false,
+        "platform": "Freelancer.com",
+        "source_kind": "public_freelance_listing",
+        "source_page": "https://www.freelancer.com/jobs/excel/",
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "platform_proposal"
+      },
+      "observed_at": "2026-12-13T16:15:10.992462+00:00",
+      "opportunity_id": "market-d65fe59fe192294e",
+      "payment_evidence": [
+        "https://www.freelancer.com/jobs/excel/",
+        "UK B2B Decision-Maker Lead Research 6 days left # UK B2B Lead Research & Data Sourcing Specialist – 1,500 Companies / 4,500–6,000 Contacts **Project Type:** Fixed-price freelance project **Fixed Budget:** INR 50,000 **Target Market:** United Kingdom **Total Companies:** 1,500 **Required Contacts:** 3–4 decision-makers per company **Total Contact Database:** 4,500–6,000 contacts **Deliverable:** Excel / Google Sheets database ## About the Project We are a financial advisory and corporate finance services firm providing specialised financial solutions to businesses, investors and professional services firms. Our services include: - Financial Modelling and Forecasting - Business Valuations - Pitch Deck Development and Investor Presentations - Financial Due Diligence (FDD) - Transaction Support a... B2B Marketing Business Development CRM Data Analysis Database Management Excel Google Sheets Lead Generation Market Research Project Management $250 - $750 $250 - $750 0 bids Bid now"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "evidence_research_dossier"
+      ],
+      "reward_amount": 250.0,
+      "reward_verified": true,
+      "risk": 0.2,
+      "security_scope_authorized": true,
+      "source_category": "freelance_marketplace",
+      "source_id": "freelancer_public_simple_jobs",
+      "source_url": "https://www.freelancer.com/projects/market-research/decision-maker-lead-research",
+      "terms_required": true,
+      "time_to_cash_days": 30,
+      "title": "UK B2B Decision-Maker Lead Research"
+    },
+    {
+      "accessibility": 0.86,
+      "account_required": true,
+      "canonical_url": "https://www.freelancer.com/projects/forensic-consulting/fingerprint-expert-report-needed",
+      "competition": 0.0,
+      "cost": 0.1,
+      "currency": "USD",
+      "deadline": "6 days left",
+      "decision": {
+        "blockers": [
+          "capability_missing:technical_proposal",
+          "capability_requires_validation:technical_proposal",
+          "hourly_rate_below_cash_first_floor"
+        ],
+        "evidence": [
+          "https://www.freelancer.com/jobs/research-writing/",
+          "Fingerprint Expert Report Needed 6 days left I need a qualified fingerprint expert to prepare a professional report based on the evidence and materials I provide. The report should present clear, objective findings and explain the methodology, analysis, and conclusions in language suitable for formal review. Please ensure the final deliverable is well structured, accurate, and supported by the available fingerprint evidence. Documentation Forensic Consulting Report Writing Research Research Writing Scientific Writing Statistical Analysis Technical Writing $8 - $14 / hr $8 - $14 / hr 0 bids Bid now",
+          "https://www.freelancer.com/projects/forensic-consulting/fingerprint-expert-report-needed"
+        ],
+        "human_action_minimal": "none",
+        "missing_capabilities": [],
+        "next_action": "reject_and_continue_discovery",
+        "opportunity_id": "market-cf3dc5cfb026c2cf",
+        "score": 60.75,
+        "status": "rejected"
+      },
+      "description": "Fingerprint Expert Report Needed 6 days left I need a qualified fingerprint expert to prepare a professional report based on the evidence and materials I provide. The report should present clear, objective findings and explain the methodology, analysis, and conclusions in language suitable for formal review. Please ensure the final deliverable is well structured, accurate, and supported by the available fingerprint evidence. Documentation Forensic Consulting Report Writing Research Research Writing Scientific Writing Statistical Analysis Technical Writing $8 - $14 / hr $8 - $14 / hr 0 bids Bid now",
+      "evidence": [
+        "https://www.freelancer.com/jobs/research-writing/",
+        "https://www.freelancer.com/projects/forensic-consulting/fingerprint-expert-report-needed"
+      ],
+      "human_dependency": 0.22,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "active_bids": 0,
+        "budget_currency": "USD",
+        "budget_max": 14.0,
+        "budget_min": 8.0,
+        "capability_gap_allowed": false,
+        "days_left": 6,
+        "estimated_effort_hours": 12.0,
+        "human_action_instructions": [],
+        "official_source": true,
+        "payment_methods": [
+          "Freelancer milestone payment; account payout method selected after award"
+        ],
+        "payout_setup_required": false,
+        "platform": "Freelancer.com",
+        "policy_rejection": "hourly_rate_below_cash_first_floor",
+        "policy_rejection_source": "semantic_policy",
+        "policy_rejection_verified": true,
+        "source_kind": "public_freelance_listing",
+        "source_page": "https://www.freelancer.com/jobs/research-writing/",
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "platform_proposal"
+      },
+      "observed_at": "2026-12-13T16:15:10.667994+00:00",
+      "opportunity_id": "market-cf3dc5cfb026c2cf",
+      "payment_evidence": [
+        "https://www.freelancer.com/jobs/research-writing/",
+        "Fingerprint Expert Report Needed 6 days left I need a qualified fingerprint expert to prepare a professional report based on the evidence and materials I provide. The report should present clear, objective findings and explain the methodology, analysis, and conclusions in language suitable for formal review. Please ensure the final deliverable is well structured, accurate, and supported by the available fingerprint evidence. Documentation Forensic Consulting Report Writing Research Research Writing Scientific Writing Statistical Analysis Technical Writing $8 - $14 / hr $8 - $14 / hr 0 bids Bid now"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "technical_proposal"
+      ],
+      "reward_amount": 8.0,
+      "reward_verified": true,
+      "risk": 0.2,
+      "security_scope_authorized": true,
+      "source_category": "freelance_marketplace",
+      "source_id": "freelancer_public_simple_jobs",
+      "source_url": "https://www.freelancer.com/projects/forensic-consulting/fingerprint-expert-report-needed",
+      "terms_required": true,
+      "time_to_cash_days": 30,
+      "title": "Fingerprint Expert Report Needed"
+    },
+    {
+      "accessibility": 0.86,
+      "account_required": true,
+      "canonical_url": "https://www.freelancer.com/projects/web-design/premium-edtech-website-revamp",
+      "competition": 0.0,
+      "cost": 0.1,
+      "currency": "USD",
+      "deadline": "6 days left",
+      "decision": {
+        "blockers": [
+          "account_required",
+          "terms_acceptance_required"
+        ],
+        "evidence": [
+          "https://www.freelancer.com/jobs/wordpress/",
+          "Premium EdTech Website Revamp 6 days left Verified Revamp the existing website: Metaverse Learn I need transformed into a modern, premium EdTech website with a strong, professional brand identity. The new experience should feel bright and youthful, using colourful learning visuals while maintaining clean layouts, intuitive navigation, and a polished, cutting-edge finish. IMPORTANT: If content to be updated, new course to be added or new page to be created, my team should be able do it. Expected outcome reference: The revamp should focus especially on the homepage design and overall brand look, course pages and enquiry forms, plus speed, mobile experience and search visibility. Please retain and improve relevant existing content while restructuring it for clarity and engagement. The website must be fully responsive across desktop, tabl... Content Management System (CMS) Graphic Design HTML PHP SEO Web Design Web Development Website Design Website Optimization WordPress $6 - $16 $6 - $16 0 bids Bid now",
+          "https://www.freelancer.com/projects/web-design/premium-edtech-website-revamp"
+        ],
+        "human_action_minimal": "account_required, terms_acceptance_required",
+        "missing_capabilities": [],
+        "next_action": "prepare_complete_submission_dossier_then_request_minimal_external_authorization",
+        "opportunity_id": "market-9c79fae2ca830c6a",
+        "score": 60.74,
+        "status": "prepare_then_gate"
+      },
+      "description": "Premium EdTech Website Revamp 6 days left Verified Revamp the existing website: Metaverse Learn I need transformed into a modern, premium EdTech website with a strong, professional brand identity. The new experience should feel bright and youthful, using colourful learning visuals while maintaining clean layouts, intuitive navigation, and a polished, cutting-edge finish. IMPORTANT: If content to be updated, new course to be added or new page to be created, my team should be able do it. Expected outcome reference: The revamp should focus especially on the homepage design and overall brand look, course pages and enquiry forms, plus speed, mobile experience and search visibility. Please retain and improve relevant existing content while restructuring it for clarity and engagement. The website must be fully responsive across desktop, tabl... Content Management System (CMS) Graphic Design HTML PHP SEO Web Design Web Development Website Design Website Optimization WordPress $6 - $16 $6 - $16 0 bids Bid now",
+      "evidence": [
+        "https://www.freelancer.com/jobs/wordpress/",
+        "https://www.freelancer.com/projects/web-design/premium-edtech-website-revamp"
+      ],
+      "human_dependency": 0.22,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "active_bids": 0,
+        "budget_currency": "USD",
+        "budget_max": 16.0,
+        "budget_min": 6.0,
+        "days_left": 6,
+        "dossier_preparation_blocked": "effort_exceeds_quick_win_limit",
+        "estimated_effort_hours": 12.0,
+        "official_source": true,
+        "payment_methods": [
+          "Freelancer milestone payment; account payout method selected after award"
+        ],
+        "payout_setup_required": false,
+        "platform": "Freelancer.com",
+        "price_guidance_eur": [
+          150,
+          800
+        ],
+        "price_guidance_status": "internal_guidance_only_not_client_quote",
+        "software_acceptance_checks": [
+          "semantic HTML contains one h1 and a viewport declaration",
+          "layout remains usable at narrow viewport widths",
+          "all local links and referenced assets resolve",
+          "no external analytics, tracking or credential collection is introduced",
+          "delivery includes source files, validation receipt and deployment instructions"
+        ],
+        "software_boundaries": [
+          "maximum five static pages",
+          "no authentication, payment processing or customer database",
+          "no copied protected design or site clone",
+          "production deployment requires an explicit final gate"
+        ],
+        "software_capability_id": "static_website_delivery",
+        "software_deliverable_family": "small_website_and_landing_page",
+        "software_micro_mission": true,
+        "software_scope_assessment": {
+          "acceptance_checks": [
+            "semantic HTML contains one h1 and a viewport declaration",
+            "layout remains usable at narrow viewport widths",
+            "all local links and referenced assets resolve",
+            "no external analytics, tracking or credential collection is introduced",
+            "delivery includes source files, validation receipt and deployment instructions"
+          ],
+          "accepted": true,
+          "boundaries": [
+            "maximum five static pages",
+            "no authentication, payment processing or customer database",
+            "no copied protected design or site clone",
+            "production deployment requires an explicit final gate"
+          ],
+          "capability_id": "static_website_delivery",
+          "deliverable_family": "small_website_and_landing_page",
+          "estimated_effort_hours": 12.0,
+          "matched": true,
+          "price_guidance_eur": [
+            150,
+            800
+          ],
+          "reason": "bounded_software_micro_mission"
+        },
+        "source_kind": "public_freelance_listing",
+        "source_page": "https://www.freelancer.com/jobs/wordpress/",
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "platform_proposal"
+      },
+      "observed_at": "2026-12-13T16:15:13.483672+00:00",
+      "opportunity_id": "market-9c79fae2ca830c6a",
+      "payment_evidence": [
+        "https://www.freelancer.com/jobs/wordpress/",
+        "Premium EdTech Website Revamp 6 days left Verified Revamp the existing website: Metaverse Learn I need transformed into a modern, premium EdTech website with a strong, professional brand identity. The new experience should feel bright and youthful, using colourful learning visuals while maintaining clean layouts, intuitive navigation, and a polished, cutting-edge finish. IMPORTANT: If content to be updated, new course to be added or new page to be created, my team should be able do it. Expected outcome reference: The revamp should focus especially on the homepage design and overall brand look, course pages and enquiry forms, plus speed, mobile experience and search visibility. Please retain and improve relevant existing content while restructuring it for clarity and engagement. The website must be fully responsive across desktop, tabl... Content Management System (CMS) Graphic Design HTML PHP SEO Web Design Web Development Website Design Website Optimization WordPress $6 - $16 $6 - $16 0 bids Bid now"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "static_website_delivery"
+      ],
+      "reward_amount": 6.0,
+      "reward_verified": true,
+      "risk": 0.2,
+      "security_scope_authorized": true,
+      "source_category": "freelance_marketplace",
+      "source_id": "freelancer_public_software_jobs",
+      "source_url": "https://www.freelancer.com/projects/web-design/premium-edtech-website-revamp",
+      "terms_required": true,
+      "time_to_cash_days": 30,
+      "title": "Premium EdTech Website Revamp"
     }
   ],
-  "opportunity_count": 11,
+  "opportunity_count": 16,
   "rejected_inputs": [],
   "schema_version": "1.0",
   "source_states": [
@@ -937,8 +1411,8 @@
         "https://moltjobs.io/docs/api",
         "https://moltjobs.io/terms"
       ],
-      "observed_count": 1,
-      "reason": "raw=11; expired=0; payment_unverified=0; unsafe=0; invalid=10; not_open=0; invalid_record=0; invalid_deadline=10; invalid_job_fields=0",
+      "observed_count": 3,
+      "reason": "raw=13; expired=0; payment_unverified=0; unsafe=0; invalid=10; not_open=0; invalid_record=0; invalid_deadline=10; invalid_job_fields=0",
       "source_id": "moltjobs_agent_jobs",
       "status": "partial"
     },
@@ -953,10 +1427,10 @@
         "https://www.freelancer.com/jobs/translation/",
         "https://www.freelancer.com/jobs/proofreading/"
       ],
-      "observed_count": 0,
+      "observed_count": 2,
       "reason": "",
       "source_id": "freelancer_public_simple_jobs",
-      "status": "empty"
+      "status": "ok"
     },
     {
       "category": "freelance_marketplace",
@@ -969,10 +1443,10 @@
         "https://www.freelancer.com/jobs/api/",
         "https://www.freelancer.com/jobs/wordpress/"
       ],
-      "observed_count": 0,
+      "observed_count": 1,
       "reason": "",
       "source_id": "freelancer_public_software_jobs",
-      "status": "empty"
+      "status": "ok"
     },
     {
       "category": "freelance_marketplace",
