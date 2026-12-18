@@ -35,15 +35,42 @@
         },
         "retry_action": "Re-run universal market qualification after promotion."
       }
+    },
+    {
+      "capability_id": "translation_delivery",
+      "marker": "<!-- louis-capability-gap:translation_delivery -->",
+      "market_value": 10.0,
+      "originating_opportunity_ids": [
+        "market-b89d7b5218849cfb"
+      ],
+      "priority_score": 63.76,
+      "specification": {
+        "acceptance_tests": [
+          "reject missing or unverified source evidence",
+          "produce a deterministic or bounded artifact",
+          "record hashes and test evidence",
+          "fail closed on legal, account, identity, payment and scope gates",
+          "pass a fixture based on the originating opportunity type"
+        ],
+        "budget_rule": "Use existing infrastructure first; any new paid dependency requires explicit approval.",
+        "objective": "Acquire and validate capability `translation_delivery` for real paid opportunities.",
+        "originating_market_url": "https://www.freelancer.com/projects/voice-over/peruvian-spanish-audio-recording",
+        "promotion_rule": "Promote only after unit tests and one dry-run artifact; never infer external submission or revenue.",
+        "required_interface": {
+          "input": "canonical opportunity dossier and source evidence",
+          "output": "testable deliverable, validation evidence and execution receipt"
+        },
+        "retry_action": "Re-run universal market qualification after promotion."
+      }
     }
   ],
   "decision_counts": {
-    "capability_build": 10,
+    "capability_build": 11,
     "executable_now": 0,
     "prepare_then_gate": 0,
     "rejected": 0
   },
-  "generated_at": "2026-12-17T19:10:09.219183+00:00",
+  "generated_at": "2026-12-18T08:30:47.443152+00:00",
   "mission_prompt": "docs/prompts/UNIVERSAL_MARKET_MONETIZATION.md",
   "mission_prompt_sha256": "e6bbb8f2671b20ba5b951b0df3182aed027f8efa027739735f8c3617507a5890",
   "opportunities": [
@@ -666,9 +693,84 @@
       "terms_required": false,
       "time_to_cash_days": 30,
       "title": "[QUARANTINED — DO NOT CLAIM] Seed a paid distribution tooling child bounty"
+    },
+    {
+      "accessibility": 0.86,
+      "account_required": true,
+      "canonical_url": "https://www.freelancer.com/projects/voice-over/peruvian-spanish-audio-recording",
+      "competition": 0.0,
+      "cost": 0.1,
+      "currency": "USD",
+      "deadline": "6 days left",
+      "decision": {
+        "blockers": [
+          "capability_missing:translation_delivery",
+          "capability_requires_validation:translation_delivery"
+        ],
+        "evidence": [
+          "https://www.freelancer.com/jobs/translation/",
+          "Peruvian Spanish Audio Recording 6 days left I need participants based in Peru to record approximately 450 short sentences in Peruvian Spanish using a smartphone. The recording should take around 30–45 minutes to complete. No professional equipment or previous recording experience is needed. Please record in a quiet environment with minimal background noise so the audio is clear and usable. The completed recordings must be submitted within 3 days. Audio Editing Audio Engineering Castilian Spanish Translator English (US) Translator Spanish Translator Translation Voice Over Voice Talent $10 - $30 $10 - $30 0 bids Bid now",
+          "https://www.freelancer.com/projects/voice-over/peruvian-spanish-audio-recording"
+        ],
+        "human_action_minimal": "none",
+        "missing_capabilities": [
+          "translation_delivery"
+        ],
+        "next_action": "create_bounded_capability_spec_test_promote_and_retry",
+        "opportunity_id": "market-b89d7b5218849cfb",
+        "score": 60.76,
+        "status": "capability_build"
+      },
+      "description": "Peruvian Spanish Audio Recording 6 days left I need participants based in Peru to record approximately 450 short sentences in Peruvian Spanish using a smartphone. The recording should take around 30–45 minutes to complete. No professional equipment or previous recording experience is needed. Please record in a quiet environment with minimal background noise so the audio is clear and usable. The completed recordings must be submitted within 3 days. Audio Editing Audio Engineering Castilian Spanish Translator English (US) Translator Spanish Translator Translation Voice Over Voice Talent $10 - $30 $10 - $30 0 bids Bid now",
+      "evidence": [
+        "https://www.freelancer.com/jobs/translation/",
+        "https://www.freelancer.com/projects/voice-over/peruvian-spanish-audio-recording"
+      ],
+      "human_dependency": 0.22,
+      "identity_or_kyc_required": false,
+      "legal_entity_required": false,
+      "metadata": {
+        "active_bids": 0,
+        "budget_currency": "USD",
+        "budget_max": 30.0,
+        "budget_min": 10.0,
+        "days_left": 6,
+        "estimated_effort_hours": 8.0,
+        "official_source": true,
+        "payment_methods": [
+          "Freelancer milestone payment; account payout method selected after award"
+        ],
+        "payout_setup_required": false,
+        "platform": "Freelancer.com",
+        "source_kind": "public_freelance_listing",
+        "source_page": "https://www.freelancer.com/jobs/translation/",
+        "submission_dossier_prepared": false,
+        "submission_dossier_required": true,
+        "submission_mode": "platform_proposal"
+      },
+      "observed_at": "2026-12-18T08:30:45.516588+00:00",
+      "opportunity_id": "market-b89d7b5218849cfb",
+      "payment_evidence": [
+        "https://www.freelancer.com/jobs/translation/",
+        "Peruvian Spanish Audio Recording 6 days left I need participants based in Peru to record approximately 450 short sentences in Peruvian Spanish using a smartphone. The recording should take around 30–45 minutes to complete. No professional equipment or previous recording experience is needed. Please record in a quiet environment with minimal background noise so the audio is clear and usable. The completed recordings must be submitted within 3 days. Audio Editing Audio Engineering Castilian Spanish Translator English (US) Translator Spanish Translator Translation Voice Over Voice Talent $10 - $30 $10 - $30 0 bids Bid now"
+      ],
+      "physical_presence_required": false,
+      "required_capabilities": [
+        "translation_delivery"
+      ],
+      "reward_amount": 10.0,
+      "reward_verified": true,
+      "risk": 0.2,
+      "security_scope_authorized": true,
+      "source_category": "freelance_marketplace",
+      "source_id": "freelancer_public_simple_jobs",
+      "source_url": "https://www.freelancer.com/projects/voice-over/peruvian-spanish-audio-recording",
+      "terms_required": true,
+      "time_to_cash_days": 30,
+      "title": "Peruvian Spanish Audio Recording"
     }
   ],
-  "opportunity_count": 10,
+  "opportunity_count": 11,
   "rejected_inputs": [],
   "schema_version": "1.0",
   "source_states": [
@@ -869,10 +971,10 @@
         "https://www.freelancer.com/jobs/translation/",
         "https://www.freelancer.com/jobs/proofreading/"
       ],
-      "observed_count": 0,
+      "observed_count": 1,
       "reason": "",
       "source_id": "freelancer_public_simple_jobs",
-      "status": "empty"
+      "status": "ok"
     },
     {
       "category": "freelance_marketplace",
