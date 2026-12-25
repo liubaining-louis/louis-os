@@ -1,7 +1,7 @@
-# Reusable proposal template — bounded_translation
+# Reusable proposal template — structured_document_delivery
 
-Capability: `translation_delivery`
-Cluster: `cluster-32b15a1bdeecbda4`
+Capability: `structured_document_delivery`
+Cluster: `cluster-0ee287ec90a3ea7f`
 External submission: false
 
 ## Client-facing draft
