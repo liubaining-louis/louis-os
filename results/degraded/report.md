@@ -12,9 +12,9 @@
 - Paquet disponible pour revue : False
 - Dossier marché préparé pour revue : aucun
 - Dossiers déjà préparés hors sélection : []
-- Erreurs du relais marché : ['market_selection_mismatch']
+- Erreurs du relais marché : []
 - Registres présents ou manquants (absence ≠ registre vide) : {'intents': 'missing', 'degraded_receipts': 'missing', 'submission_receipts': 'missing', 'external_action_receipts': 'present'}
-- Suite du pilote : repair_market_handoff_evidence
+- Suite du pilote : review_tracking_issue_and_wait_for_qualified_candidate
 - Relais conversationnel : results/degraded/operator-briefing.json ; docs/github-operator-handoff.md
 - Le pilote connecté agit pendant une conversation active ; aucun réveil automatique.
 
