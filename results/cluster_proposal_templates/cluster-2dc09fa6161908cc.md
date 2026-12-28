@@ -1,7 +1,7 @@
-# Reusable proposal template — structured_document_delivery
+# Reusable proposal template — proofreading_and_document_editing
 
 Capability: `structured_document_delivery`
-Cluster: `cluster-0ee287ec90a3ea7f`
+Cluster: `cluster-2dc09fa6161908cc`
 External submission: false
 
 ## Client-facing draft
